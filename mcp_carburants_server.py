@@ -58,17 +58,6 @@ def erreur_carburant(texte):
     return f"Carburant « {texte} » inconnu. Valeurs possibles : gazole, sp95, e10, sp98, e85, gplc."
 
 
-def filtre_zone(df, zone):
-    """Retourne (sous-tableau, nom de la zone) ou (None, message d'erreur)."""
-    if not zone or not zone.strip():
-        return df, "France métropolitaine"
-    z = sans_accents(zone)
-    masque = (df["_dep"] == z) | (df["_reg"] == z) | (df["code_departement"].fillna("").str.lower() == z)
-    if not masque.any():
-        return None, (f"Zone « {zone} » introuvable. Donne un nom exact de département (ex. Finistère, Paris), "
-                      f"de région (ex. Bretagne) ou un code de département (ex. 29, 2A).")
-    return df[masque], zone.strip()
-
 
 def filtre_route(df, type_route):
     t = sans_accents(type_route or "tous")

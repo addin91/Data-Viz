@@ -35,8 +35,8 @@ Voici les 5 stations de gazole les moins chères en Essonne :
     5. 94 BLD ST MICHEL à Morigny-Champigny (91150) : 1.919 €/L
 
 
-2. « Quel carburant a le plus de ruptures en Île-de-France ? » → [copier la réponse]
-Le carburant avec le plus de rupture temporaire en Île-de-France est le GPLc, avec un taux de rupture de 36,7 %.
+2. « Quel carburant a le plus de ruptures en Île-de-France ? » →
+   Le carburant avec le plus de rupture temporaire en Île-de-France est le GPLc, avec un taux de rupture de 36,7 %.
 
 3. « Et pour le Gazole ? » (question de suivi) → 
 Le gazole a 2,5% de ruptures en Île-de-France, ce qui signifie que 21 stations sur 831 ont des problèmes de carburant.

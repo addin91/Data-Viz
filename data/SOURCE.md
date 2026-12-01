@@ -31,7 +31,7 @@ Aucune station d'outre-mer (latitudes 41,4° à 51,1°, longitudes -4,7° à 9,5
 | Colonne(s) | Rôle | Remarques |
 |---|---|---|
 | `id` | Identifiant de la station | Unique (vérifié) |
-| `latitude`, `longitude` | Position | Encodés en degrés × 100 000 (vérifié sur 3 lignes) |
+| `latitude`, `longitude` | Position | Encodés en degrés × 100 000 vérifié sur les 9 828 lignes |
 | `geom` | Position au format texte « lat, lon » | En degrés |
 | `Code postal`, `Adresse`, `Ville` | Localisation administrative | `Adresse` conservée pour permettre à l'utilisateur de repérer une station (aucun nom ni marque dans les données) |
 | `Département`, `code_departement`, `Région`, `code_region` | Rattachement territorial | 4 lignes sans ville ni région |
